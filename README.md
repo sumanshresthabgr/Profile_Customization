@@ -94,7 +94,7 @@ Technology doesn't stop at software.
 I'm equally fascinated by the physical side of computing — circuits, components, hardware and the process of making something work with my own hands.
 
 ### Things I love exploring
-|-----------------------------------------------------------------|
+
 |        Area         |             Interest                      |
 |---------------------|-------------------------------------------|
 | ⚡ Electronics      | Circuits and electronic components        |
@@ -103,7 +103,7 @@ I'm equally fascinated by the physical side of computing — circuits, component
 | 🖥️ Hardware         | Computer components and troubleshooting   |
 | 💡 Innovation       | Turning ideas into practical projects     |
 | 🔬 Technology       | Understanding how things work             |
-|------------------------------------------------------------------|
+
 **My maker mindset:** Imagine → Experiment → Build → Improve.
 
 <!-- ================= ADVENTURE ================= -->
@@ -197,17 +197,33 @@ HTML · CSS · PHP
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"/>
+<!-- GitHub Stats -->
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sumanshresthabgr&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"/>
+
+<!-- Top Languages -->
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumanshresthabgr&layout=compact&theme=github_dark&hide_border=true"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true&background=0D1117"/>
+<!-- GitHub Streak -->
+
+<img src="https://streak-stats.demolab.com?user=sumanshresthabgr&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 
 ---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
