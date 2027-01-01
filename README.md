@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/neon-mountain-github-banner.png" width="100%" alt="Suman Shrestha Neon Mountain Banner"/>
+<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/neon-mountain-github-banner.png" width="100%" alt="Suman Shrestha Neon Mountain Banner"/>
 
 <br>
 
