@@ -2,7 +2,7 @@
 <!-- ==================================================
      SUMAN SHRESTHA | NEON 3D CYBERPUNK PROFILE
 =================================================== -->
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=header" width="100%"/>
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/Neon Mountain Dreams_ Suman Shrestha.png" width="100%" alt="Suman Shrestha Neon Mountain Banner"/>
@@ -11,10 +11,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+universe+%F0%9F%91%8B;Building+Ideas+with+Code+%F0%9F%92%BB;Exploring+Technology+%26+Electronics+%E2%9A%A1;Chasing+Mountains+%26+Adventures+%F0%9F%8F%94%EF%B8%8F;Think+%E2%80%A2+Create+%E2%80%A2+Explore+%F0%9F%9A%80"/>
 
-<br><br>
+<br>
 
 </div>
-
 ---
 
 <table>
@@ -48,25 +47,21 @@ I enjoy turning ideas into practical applications, experimenting with new techno
 <h2>⚡ TECH STACK</h2>
 
 **Programming Languages**
-
 <p>
 <img src="https://skillicons.dev/icons?i=php,python,cpp&theme=dark"/>
 </p>
 
 **Web Development**
-
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel&theme=dark"/>
 </p>
 
 **Database & Tools**
-
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux&theme=dark"/>
 </p>
 
 **Currently Exploring**
-
 <p>
 <img src="https://skillicons.dev/icons?i=python,php,laravel&theme=dark"/>
 </p>
@@ -90,7 +85,7 @@ I enjoy turning ideas into practical applications, experimenting with new techno
 
 Technology doesn't stop at software.
 
-I'm fascinated by the physical side of computing — circuits, components, hardware and the process of making something work with my own hands.
+I'm fascinated by the physical side of computing, circuits, components, hardware and the process of making something work with my own hands.
 
 | Area | Interest |
 |---|---|
@@ -105,7 +100,6 @@ I'm fascinated by the physical side of computing — circuits, components, hardw
 </td>
 </tr>
 </table>
-
 ---
 
 ## 🏔️ BEYOND THE SCREEN
@@ -307,7 +301,7 @@ Learning and experimenting with Laravel.
 </a>
 
 <a href="mailto:sumansumanstha69@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
@@ -323,5 +317,4 @@ Learning and experimenting with Laravel.
 *Keep building. Keep exploring. Never stop learning.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=footer" width="100%"/>
-
 </div>
