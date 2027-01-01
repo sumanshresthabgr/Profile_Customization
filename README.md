@@ -4,6 +4,9 @@
 =================================================== -->
 <!-- NEON HEADER + BANNER -->
 <div align="center">
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:090014,50:5A189A,100:00D9FF&height=150&section=header" width="100%"/>
+</div>
   <img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/Neon%20Mountain%20Dreams_%20Suman%20Shrestha.png" width="100%" alt="Suman Shrestha Neon Mountain Banner" style="display:block;"/>
 </div>
  
