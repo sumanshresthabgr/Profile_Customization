@@ -2,10 +2,12 @@
 <!-- ==================================================
      SUMAN SHRESTHA | NEON 3D CYBERPUNK PROFILE
 =================================================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=header" width="100%"/>
+<!-- HEADER WAVE -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/Neon Mountain Dreams_ Suman Shrestha.png" width="100%" alt="Suman Shrestha Neon Mountain Banner"/>
-<br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=header" width="100%" style="display:block;"/>
+  <img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/Neon%20Mountain%20Dreams_%20Suman%20Shrestha.png" width="100%" alt="Suman Shrestha Neon Mountain Banner" style="display:block;"/>
+</div>
+ 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+universe+%F0%9F%91%8B;Building+Ideas+with+Code+%F0%9F%92%BB;Exploring+Technology+%26+Electronics+%E2%9A%A1;Chasing+Mountains+%26+Adventures+%F0%9F%8F%94%EF%B8%8F;Think+%E2%80%A2+Create+%E2%80%A2+Explore+%F0%9F%9A%80"/>
 
 <br>
