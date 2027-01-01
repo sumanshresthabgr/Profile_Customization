@@ -1,15 +1,15 @@
-
-<!-- =========================================
-     SUMAN SHRESTHA | NEON CYBERPUNK PROFILE
-========================================== -->
+ 
+<!-- ==================================================
+     SUMAN SHRESTHA | NEON 3D CYBERPUNK PROFILE
+=================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:240046,65:7209B7,100:00B4D8&height=210&section=header&text=Suman%20Shrestha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DEVELOPER%20%7C%20MAKER%20%7C%20EXPLORER&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/neon-mountain-github-banner.png" width="100%" alt="Suman Shrestha Neon Mountain Banner"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=D946EF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+universe+%F0%9F%91%8B;Building+Ideas+with+Code+%F0%9F%92%BB;Exploring+Technology+%26+Electronics+%E2%9A%A1;Chasing+Mountains+%26+Adventures+%F0%9F%8F%94%EF%B8%8F;Think+%E2%80%A2+Create+%E2%80%A2+Explore+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+universe+%F0%9F%91%8B;Building+Ideas+with+Code+%F0%9F%92%BB;Exploring+Technology+%26+Electronics+%E2%9A%A1;Chasing+Mountains+%26+Adventures+%F0%9F%8F%94%EF%B8%8F;Think+%E2%80%A2+Create+%E2%80%A2+Explore+%F0%9F%9A%80"/>
 
 <br><br>
 
@@ -19,15 +19,15 @@
 
 ---
 
-## 👾 ABOUT ME
+<table>
+<tr>
+<td width="57%" valign="top">
 
-<div align="center">
+<h2>👾 ABOUT ME</h2>
 
 ### 💻 Developer × 🔌 Maker × 🏔️ Explorer
 
 *Build with curiosity. Explore with purpose. Create without limits.*
-
-</div>
 
 Hello! I'm **Suman Shrestha**, an Intelligence Computing student at **Dong-eui University**, originally from Nepal 🇳🇵 and currently based in South Korea 🇰🇷.
 
@@ -35,46 +35,60 @@ I'm fascinated by technology, programming, electronics, hardware and the endless
 
 I enjoy turning ideas into practical applications, experimenting with new technologies and exploring the world beyond the screen.
 
-- 💻 Interested in software development and programming.
-- 🔌 Passionate about electronics, hardware and DIY experiments.
-- 🤖 Exploring intelligent technology and computer vision.
-- 🌐 Building web applications and desktop software.
-- 🏔️ Love hiking, nature and outdoor adventures.
-- 📸 Interested in photography and discovering new places.
+- 💻 Software development
+- 🔌 Electronics and DIY experiments
+- 🤖 Intelligent technology and computer vision
+- 🌐 Web and desktop applications
+- 🏔️ Hiking and outdoor adventures
+- 📸 Photography and exploring new places
 
-> "The best way to learn is to build, break, explore and try again."
+> "Build, break, explore and try again."
 
----
+</td>
+<td width="43%" valign="top">
 
-## ⚡ TECH STACK
+<h2>⚡ TECH STACK</h2>
 
-### Programming Languages
+**Programming Languages**
 
 <p>
 <img src="https://skillicons.dev/icons?i=php,python,cpp&theme=dark"/>
 </p>
 
-### Web Development
+**Web Development**
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel&theme=dark"/>
 </p>
 
-### Database & Tools
+**Database & Tools**
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux&theme=dark"/>
 </p>
 
+**Currently Exploring**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,php,laravel&theme=dark"/>
+</p>
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## 🔌 ELECTRONICS & MAKER LAB
 
-<div align="center">
+<table>
+<tr>
+<td width="40%" align="center">
 
-<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=750&auto=format&fit=crop&q=80" width="55%" alt="Electronics circuit board"/>
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&auto=format&fit=crop&q=80" width="100%" alt="Electronics circuit board"/>
 
-</div>
+</td>
+<td width="60%" valign="middle">
 
 Technology doesn't stop at software.
 
@@ -84,30 +98,41 @@ I'm fascinated by the physical side of computing — circuits, components, hardw
 |---|---|
 | ⚡ Electronics | Circuits and components |
 | 🔧 DIY | Building and experimenting |
-| 🤖 Embedded Systems | Microcontrollers and automation |
+| 🤖 Embedded Systems | Microcontrollers |
 | 🖥️ Hardware | Computer components |
-| 💡 Innovation | Practical technology projects |
+| 💡 Innovation | Practical projects |
 
 **Imagine → Experiment → Build → Improve**
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🏔️ BEYOND THE SCREEN
 
-<div align="center">
+<table>
+<tr>
+<td width="40%" align="center">
 
-<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=750&auto=format&fit=crop&q=80" width="55%" alt="Mountain landscape"/>
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500&auto=format&fit=crop&q=80" width="100%" alt="Mountain landscape"/>
 
-</div>
+</td>
+<td width="60%" valign="middle">
 
 Not everything happens behind a screen.
 
 I love exploring unfamiliar places, enjoying nature, hiking mountain trails and discovering different cultures.
 
-| 🏔️ Hiking | 🌍 Exploring | 📸 Photography |
-|:---:|:---:|:---:|
-| Mountain trails | New destinations | Nature |
-| Outdoor adventures | Local cultures | Landscapes |
+- 🏔️ Hiking and mountain trails
+- 🌍 Exploring new destinations
+- 📸 Nature and landscape photography
+- ✈️ Outdoor adventures and travel
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -117,121 +142,115 @@ I love exploring unfamiliar places, enjoying nature, hiking mountain trails and 
 
 ### ✨ Things I've Built & Explored
 
-*Real repositories from my GitHub account.*
+*Real projects from my GitHub repositories.*
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>💼 Mero Kaam</h3>
 
-Part-time work management project focused on tracking working hours and earnings.
+Part-time work management and earnings tracking project.
 
-**Tech:** PHP · MySQL · HTML · CSS
+**PHP · MySQL · HTML · CSS**
 
-<a href="https://github.com/sumanshresthabgr/mero_kaam">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/mero_kaam">⚡ VIEW PROJECT →</a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>🎨 Air Whiteboard</h3>
 
-An air whiteboard project exploring interactive digital input.
+An interactive air whiteboard project.
 
-**Tech:** See repository
+**See repository**
 
-<a href="https://github.com/sumanshresthabgr/air-whiteboard">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/air-whiteboard">⚡ VIEW PROJECT →</a>
+
+</td>
+<td width="33%" valign="top">
+
+<h3>📋 OIM System</h3>
+
+Upgraded invitation management system.
+
+**PHP · MySQL · HTML · CSS**
+
+<a href="https://github.com/sumanshresthabgr/OIM_system_upgraded">⚡ VIEW PROJECT →</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
-
-<h3>📋 OIM System Upgraded</h3>
-
-An upgraded version of my invitation management system project.
-
-**Tech:** PHP · MySQL · HTML · CSS
-
-<a href="https://github.com/sumanshresthabgr/OIM_system_upgraded">⚡ VIEW REPOSITORY →</a>
-
-</td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>🌍 Ghumau Travel</h3>
 
-A travel website showcasing destinations and travel experiences.
+A travel website showcasing destinations and experiences.
 
-**Tech:** HTML · CSS · Web Development
+**HTML · CSS · Web Development**
 
-<a href="https://github.com/sumanshresthabgr/ghumau.github.io">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/ghumau.github.io">⚡ VIEW PROJECT →</a>
 
 </td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>💰 Expense Tracker</h3>
 
-A Python desktop application with a graphical interface for tracking expenses.
+A Python desktop application for tracking expenses.
 
-**Tech:** Python · PySide6 · Qt Designer
+**Python · PySide6 · Qt Designer**
 
-<a href="https://github.com/sumanshresthabgr/Expense-Tracker-app">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/Expense-Tracker-app">⚡ VIEW PROJECT →</a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>🌡️ Temperature Converter</h3>
 
-A desktop temperature conversion application with an executable version.
+Desktop temperature conversion application.
 
-**Tech:** Python · PySide6
+**Python · PySide6**
 
-<a href="https://github.com/sumanshresthabgr/temperature-convertor">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/temperature-convertor">⚡ VIEW PROJECT →</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>🎙️ Voice Calculator</h3>
 
-A calculator that accepts voice input for basic arithmetic operations.
+A calculator project with voice input.
 
-**Tech:** Python · Voice Input
+**Python · Voice Input**
 
-<a href="https://github.com/sumanshresthabgr/voicecalculator">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/voicecalculator">⚡ VIEW PROJECT →</a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h3>🧠 OOP Project</h3>
 
-A collection of C++ programming exercises and object-oriented programming concepts.
+Object-oriented programming project.
 
-**Tech:** C++ · OOP
+**C++ · OOP**
 
-<a href="https://github.com/sumanshresthabgr/OOP-Project">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/OOP-Project">⚡ VIEW PROJECT →</a>
 
 </td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
+<td width="33%" valign="top">
 
 <h3>⚡ Laravel Experiments</h3>
 
-Learning and experimenting with the Laravel PHP framework.
+Learning and experimenting with Laravel.
 
-**Tech:** PHP · Laravel
+**PHP · Laravel**
 
-<a href="https://github.com/sumanshresthabgr/try_laravel">⚡ VIEW REPOSITORY →</a>
+<a href="https://github.com/sumanshresthabgr/try_laravel">⚡ VIEW PROJECT →</a>
 
 </td>
 </tr>
@@ -267,13 +286,13 @@ Learning and experimenting with the Laravel PHP framework.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/output/github-contribution-grid-snake-dark.svg" width="85%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/output/github-contribution-grid-snake-dark.svg" width="85%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🌐 LET'S CONNECT
 
 <div align="center">
 
@@ -305,6 +324,6 @@ Learning and experimenting with the Laravel PHP framework.
 
 *Keep building. Keep exploring. Never stop learning.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:7209B7,75:9D00FF,100:00B4D8&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=footer" width="100%"/>
 
 </div>
