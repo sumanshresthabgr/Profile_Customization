@@ -4,7 +4,6 @@
 =================================================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=header" width="100%"/>
 <div align="center">
-
 <img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/Neon Mountain Dreams_ Suman Shrestha.png" width="100%" alt="Suman Shrestha Neon Mountain Banner"/>
 
 <br>
@@ -315,6 +314,5 @@ Learning and experimenting with Laravel.
 **Curiosity drives me. Creativity inspires me. Adventure keeps me moving.**
 
 *Keep building. Keep exploring. Never stop learning.*
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=footer" width="100%"/>
 </div>
