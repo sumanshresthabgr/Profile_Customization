@@ -4,7 +4,7 @@
 =================================================== -->
 <!-- NEON HEADER + BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=100&section=header&reversal=false" width="100%" style="display:block;"/>
+ <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090014,50:5A189A,100:00D9FF&height=150&section=header&text=CODE%20CREATE%20EXPLORE&fontSize=28&fontColor=FFFFFF&fontAlignY=50" width="100%"/>
   <img src="https://raw.githubusercontent.com/sumanshresthabgr/sumanshresthabgr/main/assets/Neon%20Mountain%20Dreams_%20Suman%20Shrestha.png" width="100%" alt="Suman Shrestha Neon Mountain Banner" style="display:block;"/>
 </div>
  
