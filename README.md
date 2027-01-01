@@ -13,8 +13,6 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=sumanshresthabgr&label=PROFILE+VISITORS&color=9D00FF&style=for-the-badge"/>
-
 </div>
 
 ---
