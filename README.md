@@ -315,5 +315,5 @@ Learning and experimenting with Laravel.
 **Curiosity drives me. Creativity inspires me. Adventure keeps me moving.**
 
 *Keep building. Keep exploring. Never stop learning.*
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:9D00FF,100:00D9FF&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,25:240046,50:5A189A,75:7B2CBF,100:00D9FF&height=180&section=footer&text=NICE%20TO%20MEET%20YOU!&fontSize=32&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%"/>
 </div>
