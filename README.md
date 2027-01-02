@@ -14,7 +14,6 @@
 <br>
 
 </div>
----
 
 <table>
 <tr>
@@ -70,7 +69,7 @@ I enjoy turning ideas into practical applications, experimenting with new techno
 </tr>
 </table>
 
----
+
 
 ## 🔌 ELECTRONICS & MAKER LAB
 
@@ -100,7 +99,7 @@ I'm fascinated by the physical side of computing, circuits, components, hardware
 </td>
 </tr>
 </table>
----
+
 
 ## 🏔️ BEYOND THE SCREEN
 
@@ -126,7 +125,7 @@ I love exploring unfamiliar places, enjoying nature, hiking mountain trails and 
 </tr>
 </table>
 
----
+
 
 ## 🚀 MY PROJECTS
 
@@ -256,7 +255,7 @@ Learning and experimenting with Laravel.
 
 </div>
 
----
+
 
 ## 📊 GITHUB STATISTICS
 
@@ -282,7 +281,7 @@ Learning and experimenting with Laravel.
 
 </div>
 
----
+
 
 ## 🌐 LET'S CONNECT
 
@@ -306,7 +305,7 @@ Learning and experimenting with Laravel.
 
 </div>
 
----
+
 
 <div align="center">
 
