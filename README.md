@@ -260,17 +260,17 @@ Learning and experimenting with Laravel.
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
-<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumanshresthabgr&layout=compact&theme=synthwave&hide_border=true"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumanshresthabgr&layout=compact&theme=synthwave&hide_border=true"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=sumanshresthabgr&show_icons=true&theme=synthwave&hide_border=true&include_all_commits=true"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumanshresthabgr&layout=compact&theme=synthwave&hide_border=true"/>
 
-<br><br>
+<br>
 
 <img width="65%" src="https://streak-stats.demolab.com?user=sumanshresthabgr&theme=synthwave&hide_border=true"/>
 
 </div>
 
----
+
 
 ## 🐍 CONTRIBUTION ACTIVITY
 
