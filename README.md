@@ -260,7 +260,7 @@ Learning and experimenting with Laravel.
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sumanshresthabgr&show_icons=true&theme=synthwave&hide_border=true"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumanshresthabgr&layout=compact&theme=synthwave&hide_border=true"/>
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumanshresthabgr&layout=compact&theme=synthwave&hide_border=true"/>
 
